@@ -1,7 +1,7 @@
 {
   "name": "my-app",
-   "homepage": "https://username.github.io/MyRouter",
-   "version": "0.1.0",
+"homepage": "https://ayaMa12.github.io/MyRouter",  
+ "version": "0.1.0",
    "private": true,
    "dependencies": {
     "@emotion/react": "^11.14.0",
