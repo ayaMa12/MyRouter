@@ -9,7 +9,7 @@ import './component/i18n';
  
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
-   <BrowserRouter basename="/MyRouter"> >
+   <BrowserRouter basename="/MyRouter"> 
   <React.StrictMode>
     <App />
   </React.StrictMode>
