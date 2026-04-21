@@ -1,17 +1,17 @@
 {
   "files": {
     "main.css": "/MyRouter/static/css/main.e0b00fb1.css",
-    "main.js": "/MyRouter/static/js/main.0110125c.js",
+    "main.js": "/MyRouter/static/js/main.d6cc9012.js",
     "static/js/453.117b0875.chunk.js": "/MyRouter/static/js/453.117b0875.chunk.js",
     "static/media/IBMPlexMono-Bold.ttf": "/MyRouter/static/media/IBMPlexMono-Bold.8c5394425e791cc7cd11.ttf",
     "static/media/Cairo-Bold.ttf": "/MyRouter/static/media/Cairo-Bold.ce0de3cc5a5937b53d2a.ttf",
     "index.html": "/MyRouter/index.html",
     "main.e0b00fb1.css.map": "/MyRouter/static/css/main.e0b00fb1.css.map",
-    "main.0110125c.js.map": "/MyRouter/static/js/main.0110125c.js.map",
+    "main.d6cc9012.js.map": "/MyRouter/static/js/main.d6cc9012.js.map",
     "453.117b0875.chunk.js.map": "/MyRouter/static/js/453.117b0875.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.e0b00fb1.css",
-    "static/js/main.0110125c.js"
+    "static/js/main.d6cc9012.js"
   ]
 }
